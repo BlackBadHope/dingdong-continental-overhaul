@@ -1,5 +1,8 @@
 # DingDong: Continental Overhaul (`v0.29.0.8`)
 
+> **Steam Workshop (Official):** [https://steamcommunity.com/sharedfiles/filedetails/?id=3849929136](https://steamcommunity.com/sharedfiles/filedetails/?id=3849929136) (`ID: 3849929136`)
+
+
 **Live Showcase:** [https://blackbadhope.github.io/dingdong-continental-overhaul/](https://blackbadhope.github.io/dingdong-continental-overhaul/)  
 **Download Release:** [v0.29.0.8 (×10-ONLY `28000×7200` + 72-Mod Pack)](https://github.com/BlackBadHope/dingdong-continental-overhaul/releases/tag/v0.29.0.8)  
 **Required ×10 Core Engine (72-Mod Full Pack):** [BlackBadHope/dingdong-core-launcher](https://github.com/BlackBadHope/dingdong-core-launcher)

@@ -1,3 +1,5 @@
+> **Steam Workshop Anchor Item:** [https://steamcommunity.com/sharedfiles/filedetails/?id=3849929136](https://steamcommunity.com/sharedfiles/filedetails/?id=3849929136) (`3849929136`)
+
 # DingDong: Continental Overhaul — Official Steam Collection Manifest
 
 This manifest enumerates every curated mod included in the **DingDong: Continental Overhaul** strict ×10-ONLY (`28000×7200`) ModPack (`enabled.json` = 72 mods; `install.txt` = 71 official third-party Steam Workshop IDs).
