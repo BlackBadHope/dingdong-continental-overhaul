@@ -1,3 +1,5 @@
+> **Published 72-Mod Steam Collection (Subscribe to All):** [https://steamcommunity.com/sharedfiles/filedetails/?id=3849932230](https://steamcommunity.com/sharedfiles/filedetails/?id=3849932230) (`ID: 3849932230`)
+
 > **Steam Workshop Anchor Item:** [https://steamcommunity.com/sharedfiles/filedetails/?id=3849929136](https://steamcommunity.com/sharedfiles/filedetails/?id=3849929136) (`3849929136`)
 
 # DingDong: Continental Overhaul — Official Steam Collection Manifest

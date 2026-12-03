@@ -1,6 +1,7 @@
 # DingDong: Continental Overhaul (`v0.29.0.8`)
 
 > **Steam Workshop (Official):** [https://steamcommunity.com/sharedfiles/filedetails/?id=3849929136](https://steamcommunity.com/sharedfiles/filedetails/?id=3849929136) (`ID: 3849929136`)
+> **1-Click 72-Mod Steam Collection (Subscribe to All):** [https://steamcommunity.com/sharedfiles/filedetails/?id=3849932230](https://steamcommunity.com/sharedfiles/filedetails/?id=3849932230) (`ID: 3849932230`)
 
 
 **Live Showcase:** [https://blackbadhope.github.io/dingdong-continental-overhaul/](https://blackbadhope.github.io/dingdong-continental-overhaul/)  
