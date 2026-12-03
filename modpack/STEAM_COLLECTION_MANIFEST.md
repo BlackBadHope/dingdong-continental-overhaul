@@ -1,7 +1,8 @@
 # DingDong: Continental Overhaul — Official Steam Collection Manifest
 
-This manifest enumerates every curated mod included in the **DingDong: Continental Overhaul** Track-A Steam Workshop ModPack (`enabled.json` = 72 mods; `install.txt` = 71 official third-party Steam Workshop IDs).
+This manifest enumerates every curated mod included in the **DingDong: Continental Overhaul** strict ×10-ONLY (`28000×7200`) ModPack (`enabled.json` = 72 mods; `install.txt` = 71 official third-party Steam Workshop IDs).
 
+- **Required ×10 Core Engine (72-Mod Full Pack):** [BlackBadHope/dingdong-core-launcher](https://github.com/BlackBadHope/dingdong-core-launcher) — required MIT runtime patcher for the full 72-mod ×10 (`28000×7200`) experience (hosted separately strictly for Steam Workshop & Re-Logic legal compliance: 0 Re-Logic bytes redistributed, isolated from Steam auto-updates). Solo mode (DingDong alone) can also boot ×10 (`28000×7200`) via built-in `PublicRamStreamingSystem` + Steam Launch Options.
 - **Zero `.tmod` redistribution:** All third-party mods are obtained exclusively from their official Steam Workshop items via Steam Collection subscription or tModLoader ModPack `install.txt`.
 - **tModLoader Steam App ID:** `1281930` (requires licensed Terraria Steam App ID `105600`).
 - **Pre-tuned sanitized configs:** Bundled in `ModConfigs/` (`CalamityMod_CalamityClientConfig.json`, `Luminance_Config.json`, `SOTS_SOTSConfig.json`, `SubworldLibrary_Config.json`, `RandomLoot_RandomLootConfig.json`, `SilkyUIFramework_Config.json`) with zero local paths or usernames.
@@ -148,4 +149,4 @@ The following mods from the internal development environment are **excluded** fr
 | `CheatSheet` | Developer cheat / debug menu; excluded from public gameplay preset |
 | `SuperSeedSearch` | Developer seed-searching utility; unnecessary overhead for normal play |
 | `PackBuilder` | ModPack authoring tool; unnecessary for end-user gameplay |
-| `TitanWorlds` | Superseded by `DingDongBiomeHomes` built-in continental world sizing & Vanilla Large compatibility |
+| `TitanWorlds` | Superseded by `DingDongBiomeHomes` built-in strict ×10 (`28000×7200`) continental world sizing |
