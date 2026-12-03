@@ -1,0 +1,101 @@
+[h1]DingDong: Continental Overhaul — Official ModPack & Steam Collection[/h1]
+
+[b]Genre:[/b] Exploration RPG / Settlement & Quest Overhaul / Cross-Mod Megapack
+[b]Runtime:[/b] 100% Stock Steam tModLoader (Track-A — zero core patching required)
+[b]Difficulty:[/b] Standard Terraria modes supported; optional Continental Hardcore preset for new continental worlds (opt-in!)
+[b]Languages:[/b] English & Russian (Русский ниже / Russian section below)
+
+[hr][/hr]
+
+[h2]What Is DingDong: Continental Overhaul?[/h2]
+[b]DingDongBiomeHomes[/b] is an exploration, world-building, and RPG progression overhaul designed both for standalone play and as the integration anchor for a curated 72-mod Steam Workshop collection (Calamity, Thorium, SOTS, Spirit Reforged, Fargo's Souls, Magic Storage, and more):
+[list]
+[*][b]61 Resident Biome Homes & Story Chains[/b] — procedural biome settlements, resident lore, choices, reputation, theft rules, and stage-scaling rewards.
+[*][b]Ocean Expeditions[/b] — a deep continental ocean basin with islands, dry air grottoes, 12 original creatures, rare sea giants, and 8 expedition rewards.
+[*][b]RPG & Equipment Systems[/b] — cross-mod damage rules, crafted weapons, mob relics, 15 synergy armor sets, and Goblin accessory upgrading & fusion.
+[*][b]Continental Worlds (x4 / x6 / x10) or Vanilla Large[/b] — play on standard Vanilla Large worlds or scale up to massive continental worlds (up to 28,000 × 7,200 tiles).
+[/list]
+
+[h2]Honest RAM & World-Size Guide[/h2]
+Choose your world size honestly based on your PC's system memory (and whether you are hosting co-op on the same machine):
+[list]
+[*][b]Vanilla Large (8,400 × 2,400):[/b] [b]8–16 GB RAM[/b] — Smooth on standard gaming PCs and laptops.
+[*][b]x4 Continental:[/b] [b]16 GB RAM / Co-op Recommended[/b] — Best balance of massive exploration and reliable multiplayer hosting.
+[*][b]x6 Continental:[/b] [b]16–24 GB RAM[/b] — Large continental expedition scale; 24 GB+ recommended if hosting co-op.
+[*][b]x10 Continental (28,000 × 7,200):[/b] [b]32 GB RAM[/b] — Full 10× area mega-continent (201.6M tiles); requires 32 GB RAM on stock tModLoader.
+[/list]
+
+[h2]Recommended Steam Launch Options (16 GB RAM Players)[/h2]
+If you play with 16 GB RAM on the full 72-mod collection, add these environment variables to tModLoader's Steam Launch Options ([i]Steam Library → tModLoader → Properties → General → Launch Options[/i]):
+[code]DOTNET_gcServer=0 DOTNET_GCConserveMemory=5 DOTNET_GCRetainVM=0[/code]
+On Windows Steam, set them via PowerShell/User Environment Variables or launch wrapper:
+[code]cmd /c "set DOTNET_gcServer=0&& set DOTNET_GCConserveMemory=5&& set DOTNET_GCRetainVM=0&& %command%"[/code]
+On Linux / Steam Deck:
+[code]DOTNET_gcServer=0 DOTNET_GCConserveMemory=5 DOTNET_GCRetainVM=0 %command%[/code]
+
+[h2]Difficulty & Save Safety (Important!)[/h2]
+[list]
+[*][b]Difficulty Lock Is Opt-In:[/b] The [i]Enforce Continental Hardcore Difficulty[/i] option in [i]Mod Configuration → DingDongServerConfig[/i] is strictly opt-in and only applies to [b]newly created[/b] continental worlds when enabled. You can toggle it OFF at any time and play Classic, Expert, Master, or Journey freely.
+[*][b]Existing Vanilla Saves Are Never Touched:[/b] DingDong never modifies, re-locks, or alters existing vanilla or non-DingDong worlds on load.
+[*][b]Restore Vanilla World Sizes Anytime:[/b] Toggle [i]Restore Vanilla World Sizes[/i] in [i]DingDongServerConfig[/i] whenever you want standard Small / Medium / Large buttons back in World Creation.
+[/list]
+
+[h2]How to Install (Steam Collection + ModPack)[/h2]
+This ModPack contains [b]zero redistributed .tmod files[/b] — every third-party mod is downloaded directly from its official Steam Workshop page.
+[olist]
+[*][b]Subscribe to the Steam Collection:[/b] Open the linked DingDong Official Steam Collection and click [b]Subscribe to All[/b] (or subscribe to [b]DingDongBiomeHomes[/b] + your chosen mods).
+[*][b]Import the ModPack (Optional Preset + Tuned Configs):[/b] Copy the ModPack folder ([code]enabled.json[/code], [code]install.txt[/code], and [code]ModConfigs/[/code]) into your tModLoader [code]ModPacks[/code] directory:
+  • Windows: [code]Documents\My Games\Terraria\tModLoader\ModPacks\DingDongContinental\[/code]
+  • Linux / Steam Deck: [code]~/.local/share/Terraria/tModLoader/ModPacks/DingDongContinental/[/code]
+[*][b]Enable in tModLoader:[/b] Launch stock Steam tModLoader → [b]Workshop → Mod Packs → DingDongContinental → Enable this Mod Pack[/b] (click [i]Import Configs[/i] to apply the recommended low-stutter client settings for Calamity, Luminance, SOTS, SubworldLibrary, RandomLoot, and SilkyUIFramework).
+[*][b]Multiplayer:[/b] All players and the host/dedicated server must enable the same mod list and versions.
+[/olist]
+
+[hr][/hr]
+
+[h1]DingDong: Continental Overhaul — Официальный Модпак и Коллекция Steam[/h1]
+
+[b]Жанр:[/b] Исследовательская RPG / Поселения и квесты / Кросс-модовый мегапак
+[b]Платформа:[/b] 100% стандартный Steam tModLoader (Track-A — без патчей ядра)
+[b]Сложность:[/b] Поддерживаются стандартные режимы Terraria; опциональный пресет Continental Hardcore для новых континентальных миров (отключаемый)
+
+[h2]Что внутри[/h2]
+[b]DingDongBiomeHomes[/b] — крупный мод на исследование, поселения и RPG-прогрессию, который работает как самостоятельно, так и в связке с кураторской коллекцией из 72 модов Steam Workshop (Calamity, Thorium, SOTS, Spirit Reforged, Fargo's Souls, Magic Storage и др.):
+[list]
+[*][b]61 резиденция и сюжетные цепочки NPC[/b] — биомные поселения, лор, выборы, репутация, правила воровства и награды по стадиям мира.
+[*][b]Океанические экспедиции[/b] — глубокий океанический бассейн с островами, сухими гротами, 12 новыми существами, редкими гигантами и 8 наградами.
+[*][b]RPG и экипировка[/b] — единые кросс-модовые правила урона, реликвии мобов, 15 сетов синергии, улучшение и слияние аксессуаров у Гоблина.
+[*][b]Континентальные миры (x4 / x6 / x10) или Vanilla Large[/b] — играйте на обычном Большом мире или создайте гигантский континент до 28 000 × 7 200 тайлов.
+[/list]
+
+[h2]Честные требования к ОЗУ (RAM) по размеру мира[/h2]
+[list]
+[*][b]Vanilla Large (Обычный большой):[/b] [b]8–16 ГБ ОЗУ[/b] — комфортная работа на большинстве ПК и ноутбуков.
+[*][b]x4 Континент:[/b] [b]16 ГБ ОЗУ / Рекомендуется для кооператива[/b] — лучший баланс масштаба и стабильности хоста.
+[*][b]x6 Континент:[/b] [b]16–24 ГБ ОЗУ[/b] — крупный экспедиционный масштаб (для хоста коопа лучше 24+ ГБ).
+[*][b]x10 Континент (28 000 × 7 200):[/b] [b]32 ГБ ОЗУ[/b] — полная десятикратная площадь (201,6 млн тайлов).
+[/list]
+
+[h2]Параметры запуска Steam для ПК с 16 ГБ ОЗУ[/h2]
+Чтобы снизить потребление памяти сборкой на ПК с 16 ГБ ОЗУ, добавьте параметры запуска tModLoader ([i]Свойства → Общие → Параметры запуска[/i]):
+[code]DOTNET_gcServer=0 DOTNET_GCConserveMemory=5 DOTNET_GCRetainVM=0[/code]
+Для Windows Steam:
+[code]cmd /c "set DOTNET_gcServer=0&& set DOTNET_GCConserveMemory=5&& set DOTNET_GCRetainVM=0&& %command%"[/code]
+Для Linux / Steam Deck:
+[code]DOTNET_gcServer=0 DOTNET_GCConserveMemory=5 DOTNET_GCRetainVM=0 %command%[/code]
+
+[h2]Безопасность сохранений и блокировка сложности[/h2]
+[list]
+[*][b]Блокировка сложности полностью опциональна:[/b] Настройка [i]Enforce Continental Hardcore Difficulty[/i] в [i]Настройках модов → DingDongServerConfig[/i] действует только при создании [b]новых[/b] континентальных миров и легко отключается. Вы можете свободно играть на Classic, Expert, Master или Journey.
+[*][b]Существующие ванильные миры не затрагиваются:[/b] Мод никогда не изменяет и не блокирует уже существующие ванильные или сторонние сохранения при загрузке.
+[*][b]Возврат стандартных размеров миров:[/b] В любой момент можно включить [i]Restore Vanilla World Sizes[/i] в [i]DingDongServerConfig[/i], чтобы вернуть обычные кнопки Small / Medium / Large.
+[/list]
+
+[h2]Установка (Коллекция Steam + ModPack)[/h2]
+Модпак [b]не перераспространяет чужие .tmod файлы[/b] — все сторонние моды скачиваются напрямую из официального Steam Workshop.
+[olist]
+[*]Откройте официальную коллекцию Steam и нажмите [b]Подписаться на всё[/b].
+[*]При желании скопируйте папку модпака ([code]enabled.json[/code], [code]install.txt[/code], [code]ModConfigs/[/code]) в [code]Documents\My Games\Terraria\tModLoader\ModPacks\DingDongContinental\[/code].
+[*]Запустите стандартный Steam tModLoader → [b]Мастерская → Наборы модов (Mod Packs) → DingDongContinental[/b] → включите набор и импортируйте конфиги.
+[*]Для мультиплеера у всех игроков и сервера должен быть одинаковый список и версии модов.
+[/olist]
