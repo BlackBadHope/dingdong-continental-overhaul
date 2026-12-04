@@ -27,7 +27,10 @@ A massive [b]x10 Continental (28,000 x 7,200 tiles)[/b] Terraria worldgen, progr
 [*]Download the ModPack configs and [url=https://github.com/BlackBadHope/dingdong-core-launcher]DingDong Core Engine[/url] (required for the full 72-mod x10 pack).
 [*]For Solo x10 on stock tModLoader, add these Steam Launch Options:
 [/olist]
-[code]DOTNET_gcServer=0 DOTNET_GCConserveMemory=5 DOTNET_GCRetainVM=0[/code]
+[b]Windows:[/b]
+[code]cmd /c "set DOTNET_gcServer=0&set DOTNET_GCConserveMemory=5&set DOTNET_GCRetainVM=0&%command%"[/code]
+[b]Linux / Steam Deck:[/b]
+[code]DOTNET_gcServer=0 DOTNET_GCConserveMemory=5 DOTNET_GCRetainVM=0 %command%[/code]
 
 [h2]Official Links[/h2]
 [list]
@@ -67,7 +70,10 @@ A massive [b]x10 Continental (28,000 x 7,200 tiles)[/b] Terraria worldgen, progr
 [*]Скачай конфиги сборки и [url=https://github.com/BlackBadHope/dingdong-core-launcher]DingDong Core Engine[/url] (обязательно для полной 72-модовой сборки).
 [*]Для Solo x10 на стоковом tModLoader добавь параметры запуска Steam:
 [/olist]
-[code]DOTNET_gcServer=0 DOTNET_GCConserveMemory=5 DOTNET_GCRetainVM=0[/code]
+[b]Windows:[/b]
+[code]cmd /c "set DOTNET_gcServer=0&set DOTNET_GCConserveMemory=5&set DOTNET_GCRetainVM=0&%command%"[/code]
+[b]Linux / Steam Deck:[/b]
+[code]DOTNET_gcServer=0 DOTNET_GCConserveMemory=5 DOTNET_GCRetainVM=0 %command%[/code]
 
 [h2]Официальные ссылки[/h2]
 [list]

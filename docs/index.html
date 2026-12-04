@@ -205,7 +205,7 @@
             <span class="ru">Один мод <code>DingDongBiomeHomes</code> (Solo) запускает ×10 (<code>28000×7200</code>) через встроенную <code>built-in memory streaming</code> и эти параметры запуска (полная 72-модовая сборка требует Core Engine):</span>
           </p>
           <div class="cbox">
-            <code id="ram-flags">DOTNET_gcServer=0 DOTNET_GCConserveMemory=5 DOTNET_GCRetainVM=0</code>
+            <code id="ram-flags">cmd /c "set DOTNET_gcServer=0&set DOTNET_GCConserveMemory=5&set DOTNET_GCRetainVM=0&%command%"</code>
             <button class="cbtn" id="copy-ram" type="button">Copy</button>
           </div>
           <div class="note">
