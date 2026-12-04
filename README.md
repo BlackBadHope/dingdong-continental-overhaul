@@ -59,35 +59,18 @@
 
 ---
 
-## Installation (×10-ONLY `28000×7200`)
+## Installation — Zero Console, Zero Manual Setup (×10-ONLY `28000×7200`)
 
-### Full 72-Mod Continental Overhaul (Requires DingDong Core Engine)
+### Full 72-Mod Pack ×10 (2 Clicks — Recommended)
 
-1. **Install Steam tModLoader** (App ID `1281930`, requires licensed Terraria) on version `2026.10.3.1`.
-2. **Install the Required ×10 Core Engine** from **[BlackBadHope/dingdong-core-launcher](https://github.com/BlackBadHope/dingdong-core-launcher)** (MIT open-source runtime patcher, 0 Re-Logic bytes, isolated copy protected from Steam updates).
-3. **Download Release Assets** from [Releases (`v0.29.0.8`)](https://github.com/BlackBadHope/dingdong-continental-overhaul/releases/tag/v0.29.0.8):
-   - `DingDongBiomeHomes.tmod`
-   - `DingDong-ModPack-v0.29.0.8.zip`
-4. **Install the Anchor Mod**:
-   - Place `DingDongBiomeHomes.tmod` into your tModLoader `Mods/` folder:
-     - Windows: `Documents\My Games\Terraria\tModLoader\Mods\`
-     - Linux: `~/.local/share/Terraria/tModLoader/Mods/`
-     - macOS: `~/Library/Application Support/Terraria/tModLoader/Mods/`
-5. **Import the 72-Mod Curated ModPack**:
-   - Extract `DingDong-ModPack-v0.29.0.8.zip` into `ModPacks\DingDong-Continental-Overhaul\` (so `enabled.json`, `install.txt`, and `ModConfigs\` sit inside that folder).
-   - Launch via **DingDong Core Engine** → **Workshop → Mod Packs → DingDong-Continental-Overhaul → Enable This Pack**.
-   - tModLoader automatically downloads all 71 companion mods from the official Steam Workshop and applies the sanitized `ModConfigs/`.
-6. **Reload Mods & Generate your ×10 (`28000×7200`) World!**
+1. **Download [`DingDongLauncher-win-x64.zip`](https://github.com/BlackBadHope/dingdong-core-launcher/releases/latest)**, unzip, and run **`DingDongLauncher.exe`** (if Windows shows a blue "Windows protected your PC" pop-up, click **More info → Run anyway** — 100% open-source MIT, 0 Re-Logic bytes).
+2. Click **"1. Subscribe to 72 Mods in Steam"** → **"Subscribe to all"** → wait for **`72 / 72`** and click **"2. PLAY DINGDONG ×10"**.
 
-### Solo Mode (DingDong Alone on Stock tModLoader)
+The launcher automatically finds Steam, enables all 72 mods, applies all 6 `ModConfigs/` (backing up your original `enabled.json`), builds the isolated ×10 engine without touching your Steam folder, applies optimal memory settings, and creates a Desktop shortcut. On Linux / Steam Deck, download **`DingDong-Play-Linux.sh`** from the same release.
 
-Running `DingDongBiomeHomes` solo (without the 71 companion mods) can also boot ×10 (`28000×7200`) using the built-in **built-in memory streaming** + the Steam Launch Options below:
+### Solo ×10 Mode (1 Click — Steam Workshop Only)
 
-```text
-DOTNET_gcServer=0 DOTNET_GCConserveMemory=5 DOTNET_GCRetainVM=0
-```
-
-> **Windows Note:** Steam passes Launch Options as command arguments, not environment variables. On Windows, set these as User Environment Variables (or launch via a `.bat` script that runs `set DOTNET_gcServer=0`, `set DOTNET_GCConserveMemory=5`, `set DOTNET_GCRetainVM=0` before starting `tModLoader`). On Linux/Steam Deck, use `DOTNET_gcServer=0 DOTNET_GCConserveMemory=5 DOTNET_GCRetainVM=0 %command%`.
+Click **Subscribe** on [Steam Workshop (`3849929136`)](https://steamcommunity.com/sharedfiles/filedetails/?id=3849929136), launch **tModLoader** in Steam as usual, enable `DingDongBiomeHomes`, and create your ×10 (`28000×7200`) world. **No Steam Launch Options or console commands needed** — built-in memory streaming and automatic LOH GC safepoints handle Solo ×10 automatically.
 
 ---
 
@@ -115,7 +98,7 @@ DOTNET_gcServer=0 DOTNET_GCConserveMemory=5 DOTNET_GCRetainVM=0
 
 - **Все миры DingDong — ТОЛЬКО ×10 (`28000×7200` тайлов):** весь континент, 161 постройка POI, 61 лорный коттедж, глубокие океаны и Бездна созданы исключительно под масштаб `28000×7200`.
 - **Обязательный движок ×10 (для полной 72-модовой сборки):** **[BlackBadHope/dingdong-core-launcher](https://github.com/BlackBadHope/dingdong-core-launcher)** — открытый MIT-патчер, **необходимый** для запуска полной 72-модовой сборки ×10. Размещён в отдельном репозитории строго по правилам Steam Workshop и Re-Logic (0 байт Re-Logic, изолированная копия, которую не затирают автообновления Steam).
-- **Solo-режим (только DingDong):** один мод `DingDongBiomeHomes` может запускать миры ×10 (`28000×7200`) благодаря встроенной системе built-in memory streaming (потоковые сохранения streaming save + automatic memory cleanup) и параметрам запуска Steam ниже. Для полной 72-модовой сборки требуется DingDong Core Engine.
+- **Solo-режим (только DingDong):** один мод `DingDongBiomeHomes` запускает миры ×10 (`28000×7200`) в 1 клик прямо из Steam Workshop — без ручных параметров запуска. Для полной 72-модовой сборки используйте 2-клик лаунчер `DingDongLauncher.exe`.
 
 ### Что внутри и результаты QA
 
@@ -124,21 +107,16 @@ DOTNET_gcServer=0 DOTNET_GCConserveMemory=5 DOTNET_GCRetainVM=0
 - **0/0 дефектов по гейтам A–E** и **0 сторонних third-party structure files** — все постройки сгенерированы оригинальным процедурным движком.
 - **72 мода в сборке** — `DingDongBiomeHomes` + 71 официальный мод из Steam Workshop через `install.txt` и 6 очищенных пресетов `ModConfigs/`.
 
-### Установка (полная 72-модовая сборка ×10)
+### Как установить и играть (без настроек и консоли)
 
-1. Установите **tModLoader 2026.10.3.1** в Steam и установите обязательный **DingDong Core Engine** из [BlackBadHope/dingdong-core-launcher](https://github.com/BlackBadHope/dingdong-core-launcher).
-2. Скачайте `DingDongBiomeHomes.tmod` и `DingDong-ModPack-v0.29.0.8.zip` со страницы [релиза `v0.29.0.8`](https://github.com/BlackBadHope/dingdong-continental-overhaul/releases/tag/v0.29.0.8).
-3. Скопируйте `DingDongBiomeHomes.tmod` в папку `Documents\My Games\Terraria\tModLoader\Mods\`.
-4. Распакуйте `DingDong-ModPack-v0.29.0.8.zip` в `Documents\My Games\Terraria\tModLoader\ModPacks\DingDong-Continental-Overhaul\`.
-5. Запустите игру через **DingDong Core Engine**, откройте **Workshop → Mod Packs → DingDong-Continental-Overhaul → Enable This Pack** — 71 мод скачается из Steam Workshop, а конфиги применятся автоматически. Создайте мир ×10 (`28000×7200`).
+**Полная сборка 72 модов ×10 (2 клика):**
+1. Скачайте **[`DingDongLauncher-win-x64.zip`](https://github.com/BlackBadHope/dingdong-core-launcher/releases/latest)**, распакуйте и запустите **`DingDongLauncher.exe`** (если Windows покажет синее окно «Защита ПК» — нажмите **Подробнее → Выполнить в любом случае**; код полностью открыт, лицензия MIT).
+2. В окне лаунчера нажмите **«1. Подписаться на 72 мода в Steam»** → **«Подписаться на всё»** → дождитесь **`72 / 72`** и жмите **«2. ИГРАТЬ В DINGDONG ×10»**.
 
-### Параметры памяти для Solo-режима ×10
+Лаунчер сам найдёт Steam, включит все 72 мода, применит 6 конфигов, ускорит движок ×10 в отдельной папке (не трогая папку Steam) и создаст ярлык на Рабочем столе. Для Linux / Steam Deck в том же релизе есть скрипт **`DingDong-Play-Linux.sh`**.
 
-```text
-DOTNET_gcServer=0 DOTNET_GCConserveMemory=5 DOTNET_GCRetainVM=0
-```
-
-Задайте эти переменные окружения перед запуском tModLoader (на Linux/Steam Deck добавьте `%command%` в конец строки параметров запуска Steam) для запуска Solo ×10 (`28000×7200`) со встроенной системой built-in memory streaming.
+**Solo ×10 (1 клик):**
+Нажмите **«Подписаться»** в [Steam Workshop (`3849929136`)](https://steamcommunity.com/sharedfiles/filedetails/?id=3849929136), запустите **tModLoader** в Steam, включите мод и создайте мир ×10 — никаких параметров запуска вводить не нужно!
 
 ---
 

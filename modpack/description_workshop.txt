@@ -1,84 +1,59 @@
 [h1]DingDong: Continental Overhaul (v0.29.0.8)[/h1]
 
-[b]1-Click 72-Mod Steam Collection (Subscribe to All):[/b]
-[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849932230]DingDong: Continental Overhaul — Official 72-Mod Pack (x10)[/url]
+[b]1-Click 72-Mod Steam Collection:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849932230]Subscribe to All 72 Mods[/url]
+[b]2-Click Windows Launcher (Auto-Setup + x10 Engine):[/b] [url=https://github.com/BlackBadHope/dingdong-core-launcher/releases/latest]Download DingDongLauncher-win-x64.zip[/url]
 
-A massive [b]x10 Continental (28,000 x 7,200 tiles)[/b] Terraria worldgen, progression, NPC residence, and endgame overhaul for tModLoader 1.4.4 — built from the ground up for the full 72-mod Calamity, Thorium, SOTS, Fargo's Souls, and Spirit Reforged adventure.
+A massive [b]x10 Continental (28,000 x 7,200 tiles)[/b] Terraria worldgen, quest UI, NPC residence, and endgame overhaul for tModLoader 1.4.4 — built for Calamity, Thorium, SOTS, Fargo's Souls, and Spirit Reforged.
 
-[h2]Strict x10-ONLY World Doctrine[/h2]
+[h2]How to Install & Play (Zero Setup, No Console)[/h2]
 [list]
-[*][b]Every DingDong World is x10 (28,000 x 7,200 tiles) ONLY[/b] — Ten times the area of a vanilla Large world, giving every biome, deep ocean, Abyss, and all 222 structures room to breathe.
-[*][b]Required x10 Core Engine (for Full 72-Mod Pack):[/b] [url=https://github.com/BlackBadHope/dingdong-core-launcher]DingDong Core Engine on GitHub[/url] — Open-source MIT runtime engine required for the full 72-mod x10 continent. Hosted separately on GitHub strictly for Steam Workshop rules and runs isolated so Steam updates never overwrite it.
-[*][b]Solo Mode on Stock tModLoader:[/b] Playing DingDong alone can also launch x10 worlds with built-in memory streaming and the Steam Launch Options below. For the full 72-mod pack, install the Core Engine.
-[/list]
-
-[h2]What's Inside[/h2]
-[list]
-[*][b]161 Handcrafted Landmarks & Estates + 61 Unique Lore Cottages[/b] — Castles, coaching inns, wizard towers, Atlantis sea temples, harbors, and cozy NPC homes built from scratch with real Terraria materials, full walkability, clean stairs, and grounded landscapes.
-[*][b]Built-In Memory Optimization[/b] — Streaming world saves and automatic memory cleanup reduce RAM spikes during world generation and play.
-[*][b]Smooth Cross-Mod Support[/b] — Designed to run cleanly alongside Calamity, Thorium, SOTS, Fargo's Souls, Spirit Reforged, Magic Storage, and 70+ curated mods without version-lock crashes.
-[*][b]Fair Difficulty Control[/b] — Never alters existing worlds; pick Continental Hardcore or your own difficulty on new x10 worlds.
-[*][b]Full English & Russian Localization[/b]
-[/list]
-
-[h2]Quick 3-Step Install[/h2]
+[*][b]Solo x10 (1 Click):[/b] Click [b]Subscribe[/b] -> launch [b]tModLoader[/b] in Steam -> enable the mod and create a x10 world. No launch options needed!
+[*][b]Full 72-Mod Pack x10 (2 Clicks, Best FPS & Lower RAM):[/b]
 [olist]
-[*]Subscribe to all 72 mods in one click via the [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849932230]Official 72-Mod Collection[/url].
-[*]Download the ModPack configs and [url=https://github.com/BlackBadHope/dingdong-core-launcher]DingDong Core Engine[/url] (required for the full 72-mod x10 pack).
-[*]For Solo x10 on stock tModLoader, add these Steam Launch Options:
+[*]Download [url=https://github.com/BlackBadHope/dingdong-core-launcher/releases/latest]DingDongLauncher-win-x64.zip[/url], unzip, and run [b]DingDongLauncher.exe[/b] (if Windows shows a blue "Windows protected your PC" pop-up, click [b]More info -> Run anyway[/b] — 100% open-source MIT).
+[*]Click [b]"1. Subscribe to 72 Mods in Steam"[/b] -> [b]"Subscribe to all"[/b] -> wait for [b]72 / 72[/b] and click [b]"2. PLAY DINGDONG x10"[/b].
 [/olist]
-[b]Windows:[/b]
-[code]cmd /c "set DOTNET_gcServer=0&set DOTNET_GCConserveMemory=5&set DOTNET_GCRetainVM=0&%command%"[/code]
-[b]Linux / Steam Deck:[/b]
-[code]DOTNET_gcServer=0 DOTNET_GCConserveMemory=5 DOTNET_GCRetainVM=0 %command%[/code]
-
-[h2]Official Links[/h2]
-[list]
-[*][b]1-Click 72-Mod Steam Collection:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849932230]Subscribe to All 72 Mods[/url]
-[*][b]Required x10 Core Engine (MIT):[/b] [url=https://github.com/BlackBadHope/dingdong-core-launcher]GitHub — dingdong-core-launcher[/url]
-[*][b]Visual Showcase & Setup Guide:[/b] [url=https://blackbadhope.github.io/dingdong-continental-overhaul/]Official Showcase Page[/url]
-[*][b]ModPack Configs & Releases:[/b] [url=https://github.com/BlackBadHope/dingdong-continental-overhaul]GitHub — dingdong-continental-overhaul[/url]
 [/list]
+The launcher finds Steam, enables all 72 mods, applies configs, runs the x10 engine in a separate folder (never touching Steam), and adds a Desktop shortcut. Linux / Steam Deck: use [b]DingDong-Play-Linux.sh[/b] from the same release.
+
+[h2]What's Inside (Strict x10-ONLY)[/h2]
+[list]
+[*][b]Every World is x10 (28,000 x 7,200)[/b] — 10x larger than Vanilla Large.
+[*][b]161 Handcrafted Landmarks + 61 Unique Lore Cottages[/b] — Castles, inns, wizard towers, Atlantis temples, harbors, and cozy NPC homes with verified walkability and stairs.
+[*][b]Custom Quest & Cartographer UI[/b] — DingDong Hub with Chronicle, Errands, and Cartographer's Case.
+[*][b]Smooth 72-Mod Support & Fair Difficulty[/b] — Never alters existing worlds; full EN & RU localization.
+[/list]
+
+[h2]Links[/h2]
+[url=https://github.com/BlackBadHope/dingdong-core-launcher/releases/latest]2-Click Launcher (MIT)[/url] | [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849932230]72-Mod Collection[/url] | [url=https://blackbadhope.github.io/dingdong-continental-overhaul/]Showcase Page[/url] | [url=https://github.com/BlackBadHope/dingdong-continental-overhaul]GitHub[/url]
 
 [hr][/hr]
 
 [h1]DingDong: Continental Overhaul — Русское описание[/h1]
 
-[b]Подключить все 72 мода в 1 клик (Коллекция Steam):[/b]
-[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849932230]DingDong: Continental Overhaul — Official 72-Mod Pack (x10)[/url]
+[b]Коллекция 72 модов в 1 клик:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849932230]Подписаться на все 72 мода[/url]
+[b]Лаунчер для Windows в 2 клика:[/b] [url=https://github.com/BlackBadHope/dingdong-core-launcher/releases/latest]Скачать DingDongLauncher-win-x64.zip[/url]
 
-Масштабная континентальная переработка генерации мира, NPC-резиденций, квестов и эндгейма для tModLoader 1.4.4 — спроектирована строго под миры [b]x10 (28 000 x 7 200 тайлов)[/b] и полную 72-модовую сборку с Calamity, Thorium, SOTS, Fargo's Souls и Spirit Reforged.
+Масштабная континентальная переработка мира, квестов с новым UI и домов NPC для tModLoader 1.4.4 — строго под миры [b]x10 (28 000 x 7 200)[/b] и сборку из 72 модов (Calamity, Thorium, SOTS, Fargo's Souls, Spirit Reforged).
 
-[h2]Доктрина миров: только x10[/h2]
+[h2]Как установить и играть (без настроек и консоли)[/h2]
 [list]
-[*][b]Все миры DingDong — строго x10 (28 000 x 7 200 тайлов)[/b] — в 10 раз больше обычного Большого мира, без компромиссов.
-[*][b]Обязательное ядро x10 (для полной сборки из 72 модов):[/b] [url=https://github.com/BlackBadHope/dingdong-core-launcher]DingDong Core Engine на GitHub[/url] — открытое ядро (MIT), вынесенное на GitHub из-за правил Steam Workshop; работает изолированно и не стирается обновлениями Steam.
-[*][b]Solo-режим на стоковом tML:[/b] Один мод DingDong умеет запускать x10 за счёт встроенной потоковой оптимизации памяти и параметров запуска Steam ниже. Для полной сборки из 72 модов требуется Core Engine.
-[/list]
-
-[h2]Что внутри[/h2]
-[list]
-[*][b]161 авторская постройка + 61 уникальный лорный коттедж[/b] — Замки, таверны, башни магов, подводные храмы, гавани и живые дома NPC с проверенной проходимостью, удобными лестницами и ландшафтом.
-[*][b]Встроенная оптимизация памяти[/b] — Потоковое сохранение мира и очистка памяти уменьшают пики RAM.
-[*][b]Мягкая совместимость с 72 модами[/b] — Без жёстких крашей при обновлении Calamity, Thorium, SOTS или RandomLoot.
-[*][b]Честная сложность[/b] — Не трогает существующие миры; свободный выбор сложности при создании нового x10-мира.
-[/list]
-
-[h2]Установка за 3 шага[/h2]
+[*][b]Solo x10 (1 клик):[/b] Нажмите [b]«Подписаться»[/b] -> запустите [b]tModLoader[/b] в Steam -> включите мод и создайте мир x10. Параметры запуска не нужны!
+[*][b]Полная сборка 72 модов x10 (2 клика, максимум FPS и меньше RAM):[/b]
 [olist]
-[*]Подпишись на все 72 мода одним кликом в [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849932230]Официальной коллекции Steam[/url].
-[*]Скачай конфиги сборки и [url=https://github.com/BlackBadHope/dingdong-core-launcher]DingDong Core Engine[/url] (обязательно для полной 72-модовой сборки).
-[*]Для Solo x10 на стоковом tModLoader добавь параметры запуска Steam:
+[*]Скачайте [url=https://github.com/BlackBadHope/dingdong-core-launcher/releases/latest]DingDongLauncher-win-x64.zip[/url], распакуйте и запустите [b]DingDongLauncher.exe[/b] (если Windows покажет «Защита ПК» — нажмите [b]Подробнее -> Выполнить в любом случае[/b]; код открыт, MIT).
+[*]Нажмите [b]«1. Подписаться на 72 мода в Steam»[/b] -> [b]«Подписаться на всё»[/b] -> дождитесь [b]72 / 72[/b] и жмите [b]«2. ИГРАТЬ В DINGDONG x10»[/b].
 [/olist]
-[b]Windows:[/b]
-[code]cmd /c "set DOTNET_gcServer=0&set DOTNET_GCConserveMemory=5&set DOTNET_GCRetainVM=0&%command%"[/code]
-[b]Linux / Steam Deck:[/b]
-[code]DOTNET_gcServer=0 DOTNET_GCConserveMemory=5 DOTNET_GCRetainVM=0 %command%[/code]
-
-[h2]Официальные ссылки[/h2]
-[list]
-[*][b]Коллекция 72 модов (1 клик):[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849932230]Подписаться на все 72 мода[/url]
-[*][b]Обязательное ядро x10 (MIT):[/b] [url=https://github.com/BlackBadHope/dingdong-core-launcher]GitHub — dingdong-core-launcher[/url]
-[*][b]Витрина и гайд:[/b] [url=https://blackbadhope.github.io/dingdong-continental-overhaul/]Официальная витрина[/url]
-[*][b]Конфиги ModPack и релизы:[/b] [url=https://github.com/BlackBadHope/dingdong-continental-overhaul]GitHub — dingdong-continental-overhaul[/url]
 [/list]
+Лаунчер сам найдёт Steam, включит 72 мода, настроит конфиги, ускорит движок x10 в отдельной папке (не трогая ваш Steam) и создаст ярлык. Для Linux / Steam Deck в том же релизе есть [b]DingDong-Play-Linux.sh[/b].
+
+[h2]Что внутри (только x10)[/h2]
+[list]
+[*][b]Все миры строго x10 (28 000 x 7 200)[/b] — в 10 раз больше Большого мира.
+[*][b]161 постройка + 61 лорный коттедж[/b] — Замки, таверны, башни магов, подводные храмы и дома NPC.
+[*][b]Квестовая система и новый UI[/b] — DingDong Hub с Хроникой, Поручениями и Саквояжем Картографа.
+[*][b]Совместимость с 72 модами и честная сложность[/b] — Не трогает старые миры; полная RU/EN локализация.
+[/list]
+
+[h2]Ссылки[/h2]
+[url=https://github.com/BlackBadHope/dingdong-core-launcher/releases/latest]Лаунчер (MIT)[/url] | [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3849932230]Коллекция 72 модов[/url] | [url=https://blackbadhope.github.io/dingdong-continental-overhaul/]Витрина[/url] | [url=https://github.com/BlackBadHope/dingdong-continental-overhaul]GitHub[/url]
