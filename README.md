@@ -15,6 +15,15 @@
 
 ![DingDong Continental Overhaul Hero Showcase](docs/assets/hero_showcase.png)
 
+
+## x10 Continental World (`28,000 × 7,200`) & Custom Illustrated Quest / Chronicle UI
+
+![Full x10 Continental World Map (28,000 x 7,200)](docs/assets/x10_world_map.jpg)
+
+| Illustrated Quest Book & Reputation UI | World Chronicle & 3-Faction Storyline UI |
+|---|---|
+| ![Quest Book UI](docs/assets/ui_quests_book.png) | ![Chronicle UI](docs/assets/ui_chronicle_book.png) |
+
 ## Strict ×10-ONLY Doctrine & Required Core Engine
 
 - **×10 (`28000×7200`) ONLY:** All DingDong worlds generate strictly at `28000×7200` continental scale.
